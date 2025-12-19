@@ -1,0 +1,1088 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Thayra Santana | UniFECAF Sinop • Graduação EAD e Semipresencial</title>
+  <meta name="description" content="Landing page da Thayra Santana (Coordenadora Comercial Externa UniFECAF em Sinop). Graduação EAD e Semipresencial. Atendimento rápido via WhatsApp."/>
+  <meta name="theme-color" content="#0B3BFF"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ["Inter", "ui-sans-serif", "system-ui"] },
+          boxShadow: {
+            glow: "0 0 0 1px rgba(255,255,255,.08), 0 20px 60px rgba(0,0,0,.45)",
+            soft: "0 10px 40px rgba(0,0,0,.18)"
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    .bg-aurora {
+      background: radial-gradient(1200px 800px at 10% 10%, rgba(59,130,246,.35), transparent 55%),
+                  radial-gradient(900px 700px at 90% 20%, rgba(99,102,241,.35), transparent 55%),
+                  radial-gradient(900px 900px at 40% 90%, rgba(16,185,129,.22), transparent 60%),
+                  linear-gradient(180deg, #070A12 0%, #070A12 100%);
+    }
+    .noise {
+      background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.18'/%3E%3C/svg%3E");
+      mix-blend-mode: overlay;
+      opacity: .35;
+      pointer-events: none;
+    }
+    html { scroll-behavior: smooth; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+
+<body class="bg-aurora text-white">
+  <div class="fixed inset-0 noise"></div>
+
+  <!-- Floating WhatsApp -->
+  <a id="waFloat" href="#" target="_blank" rel="noopener" class="fixed z-50 bottom-5 right-5 group">
+    <div class="flex items-center gap-3 rounded-full bg-emerald-500/95 hover:bg-emerald-500 px-4 py-3 shadow-glow backdrop-blur border border-white/10">
+      <div class="w-10 h-10 grid place-items-center rounded-full bg-black/15">
+        <svg viewBox="0 0 32 32" class="w-6 h-6" fill="currentColor" aria-hidden="true">
+          <path d="M19.11 17.44c-.27-.14-1.58-.78-1.82-.87-.24-.09-.42-.14-.6.14-.18.27-.69.87-.85 1.05-.16.18-.31.2-.58.07-.27-.14-1.13-.42-2.15-1.34-.79-.71-1.33-1.59-1.49-1.86-.16-.27-.02-.41.12-.55.12-.12.27-.31.4-.47.13-.16.18-.27.27-.45.09-.18.04-.34-.02-.47-.07-.14-.6-1.45-.82-1.98-.22-.54-.44-.46-.6-.47-.16-.01-.34-.01-.52-.01-.18 0-.47.07-.71.34-.24.27-.93.91-.93 2.22 0 1.31.95 2.58 1.08 2.76.13.18 1.87 2.85 4.54 4 .64.28 1.14.45 1.53.57.64.2 1.22.17 1.68.1.51-.08 1.58-.64 1.8-1.26.22-.62.22-1.15.16-1.26-.07-.11-.24-.18-.51-.31z"/>
+          <path d="M26.63 5.37C23.92 2.66 20.31 1.17 16.48 1.17 8.57 1.17 2.12 7.62 2.12 15.53c0 2.53.66 5 1.92 7.18L2 30.83l8.31-2.18c2.1 1.15 4.46 1.76 6.86 1.76h.01c7.9 0 14.35-6.45 14.35-14.36 0-3.83-1.49-7.44-4.2-10.68zm-10.15 22.6h-.01c-2.14 0-4.24-.58-6.08-1.68l-.44-.26-4.93 1.29 1.32-4.8-.29-.49c-1.22-2.04-1.86-4.39-1.86-6.81 0-7.13 5.8-12.93 12.94-12.93 3.45 0 6.69 1.34 9.13 3.78 2.44 2.44 3.78 5.68 3.78 9.13 0 7.14-5.81 12.95-12.96 12.95z"/>
+        </svg>
+      </div>
+      <div class="leading-tight">
+        <p class="text-sm font-semibold">Atendimento rápido</p>
+        <p class="text-xs text-white/85">Falar no WhatsApp</p>
+      </div>
+      <span class="text-xs font-semibold opacity-0 group-hover:opacity-100 transition bg-white/10 px-2 py-1 rounded-full">Clique aqui</span>
+    </div>
+  </a>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 border-b border-white/10 bg-black/20 backdrop-blur">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="h-16 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-xl bg-white/10 border border-white/10 grid place-items-center shadow-soft">
+            <span class="font-black tracking-tight">TS</span>
+          </div>
+          <div>
+            <p class="font-bold leading-none">Thayra Santana</p>
+            <p class="text-xs text-white/70 leading-none">Coordenadora Comercial Externa • UniFECAF • Sinop (MT)</p>
+          </div>
+        </div>
+
+        <nav class="hidden md:flex items-center gap-6 text-sm text-white/80">
+          <a class="hover:text-white" href="#sobre">Sobre</a>
+          <a class="hover:text-white" href="#cursos">Cursos</a>
+          <a class="hover:text-white" href="#como-funciona">Teste Vocacional</a>
+          <a class="hover:text-white" href="#duvidas">Dúvidas</a>
+          <a class="hover:text-white" href="#contato">Contato</a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <button id="btnQuick" class="hidden sm:inline-flex items-center gap-2 rounded-xl bg-emerald-500/90 hover:bg-emerald-500 px-4 py-2 text-sm font-semibold shadow-soft border border-white/10">
+            <span>WhatsApp</span>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M4 12a8 8 0 0 1 15.24-3.12A8 8 0 0 1 12 20a7.93 7.93 0 0 1-4.13-1.15L4 20l1.21-3.68A7.96 7.96 0 0 1 4 12zm4.9-1.3c.2-.2.46-.3.74-.28.3.02.55.16.73.4l.85 1.13c.2.27.24.62.1.92l-.28.6c-.1.2-.07.44.08.62.63.77 1.4 1.4 2.28 1.88.2.1.44.06.6-.1l.6-.56c.27-.25.65-.33 1-.2l1.28.5c.28.1.48.34.55.62.07.3.01.6-.17.83-.5.65-1.08 1.1-1.74 1.34-.32.12-.67.14-1 .05-3.07-.86-5.46-3.05-6.76-6.1-.14-.33-.16-.7-.05-1.05.22-.71.62-1.35 1.2-1.9z"/></svg>
+          </button>
+          <button id="mobileMenuBtn" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h16v2H4z"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobileMenu" class="md:hidden hidden pb-4">
+        <div class="flex flex-col gap-2 text-sm text-white/85">
+          <a class="px-3 py-2 rounded-xl hover:bg-white/5 border border-white/10" href="#sobre">Sobre</a>
+          <a class="px-3 py-2 rounded-xl hover:bg-white/5 border border-white/10" href="#cursos">Cursos</a>
+          <a class="px-3 py-2 rounded-xl hover:bg-white/5 border border-white/10" href="#como-funciona">Teste Vocacional</a>
+          <a class="px-3 py-2 rounded-xl hover:bg-white/5 border border-white/10" href="#duvidas">Dúvidas</a>
+          <a class="px-3 py-2 rounded-xl hover:bg-white/5 border border-white/10" href="#contato">Contato</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-10">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7">
+          <div class="inline-flex items-center gap-2 rounded-full bg-white/5 border border-white/10 px-3 py-1 text-xs text-white/80">
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            Atendimento humanizado e rápido via WhatsApp
+          </div>
+
+          <h1 class="mt-4 text-4xl sm:text-5xl font-black tracking-tight">
+            Sua graduação (EAD ou Semipresencial) com um caminho claro até a matrícula.
+          </h1>
+
+          <p class="mt-4 text-white/75 text-lg leading-relaxed">
+            Eu sou <span class="font-semibold text-white">Thayra Santana</span>, Coordenadora Comercial Externa em <span class="font-semibold text-white">Sinop (MT)</span>.
+            Minha missão é transformar sua dúvida em decisão e a decisão em um novo começo.
+          </p>
+
+          <div class="mt-6 flex flex-col sm:flex-row gap-3">
+            <a id="ctaHeroWA" href="#" target="_blank" rel="noopener"
+               class="inline-flex items-center justify-center gap-2 rounded-2xl bg-emerald-500/95 hover:bg-emerald-500 px-6 py-4 font-semibold shadow-glow border border-white/10">
+              Quero falar com a Thayra agora
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4v10a2 2 0 0 1-2 2H7l-4 4V6a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2zm-4 5H8v2h8V9zm0-3H8v2h8V6zm-2 6H8v2h6v-2z"/></svg>
+            </a>
+
+            <a href="#cursos"
+               class="inline-flex items-center justify-center gap-2 rounded-2xl bg-white/5 hover:bg-white/10 px-6 py-4 font-semibold border border-white/10">
+              Ver cursos e modalidades
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 14.5l-6-6 1.4-1.4L12 11.7l4.6-4.6L18 8.5z"/></svg>
+            </a>
+          </div>
+
+          <div class="mt-8 grid sm:grid-cols-3 gap-3">
+            <div class="rounded-2xl bg-white/5 border border-white/10 p-4">
+              <p class="text-xs text-white/70">Missão UniFECAF</p>
+              <p class="mt-1 font-semibold">“Ser a maior e melhor experiência educacional do Brasil.”</p>
+            </div>
+            <div class="rounded-2xl bg-white/5 border border-white/10 p-4">
+              <p class="text-xs text-white/70">Reconhecimento</p>
+              <p class="mt-1 font-semibold">IGC 4 (MEC, 2018)</p>
+            </div>
+            <div class="rounded-2xl bg-white/5 border border-white/10 p-4">
+              <p class="text-xs text-white/70">Capilaridade</p>
+              <p class="mt-1 font-semibold">+500 polos EAD no Brasil</p>
+            </div>
+          </div>
+
+          <p class="mt-4 text-xs text-white/60">
+            Dica rápida: me chama no WhatsApp e eu te ajudo a escolher o melhor curso (e modalidade) de acordo com sua rotina e objetivo.
+          </p>
+        </div>
+
+        <div class="lg:col-span-5">
+ <!-- FOTO PROFISSIONAL -->
+  <div class="flex justify-center mb-5">
+    <img
+      src="thayyra.jpg"
+      alt="Thayra Santana - UniFECAF"
+      class="w-36 h-36 sm:w-44 sm:h-44 rounded-3xl object-cover border border-white/20 shadow-glow"
+    />
+  </div>
+
+          <div class="rounded-3xl bg-white/5 border border-white/10 shadow-glow p-6">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <p class="text-sm text-white/70">Atendimento em 3 passos</p>
+                <h2 class="mt-1 text-xl font-extrabold">Rápido, humano e sem burocracia.</h2>
+              </div>
+              <span class="text-xs font-semibold bg-emerald-500/20 text-emerald-200 border border-emerald-400/20 px-3 py-1 rounded-full">
+                WhatsApp-first
+              </span>
+            </div>
+
+            <ol class="mt-5 space-y-3">
+              <li class="flex gap-3">
+                <div class="w-8 h-8 rounded-xl bg-white/10 border border-white/10 grid place-items-center font-bold">1</div>
+                <div>
+                  <p class="font-semibold">Você me conta seu objetivo</p>
+                  <p class="text-sm text-white/70">Carreira, tempo disponível, rotina e urgência.</p>
+                </div>
+              </li>
+              <li class="flex gap-3">
+                <div class="w-8 h-8 rounded-xl bg-white/10 border border-white/10 grid place-items-center font-bold">2</div>
+                <div>
+                  <p class="font-semibold">Eu indico curso + modalidade</p>
+                  <p class="text-sm text-white/70">Com foco no seu perfil e no que o mercado pede.</p>
+                </div>
+              </li>
+              <li class="flex gap-3">
+                <div class="w-8 h-8 rounded-xl bg-white/10 border border-white/10 grid place-items-center font-bold">3</div>
+                <div>
+                  <p class="font-semibold">Fechamos sua matrícula com clareza</p>
+                  <p class="text-sm text-white/70">Acompanhamento até você começar.</p>
+                </div>
+              </li>
+            </ol>
+
+            <div class="mt-6 grid grid-cols-2 gap-3">
+              <button id="btnQuiz" class="rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 p-4 text-left">
+                <p class="font-semibold">🧭 Mini teste</p>
+                <p class="text-sm text-white/70">Vocacional rápido</p>
+              </button>
+              <button id="btnLead" class="rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 p-4 text-left">
+                <p class="font-semibold">📩 Quero prioridade</p>
+                <p class="text-sm text-white/70">Salvar seu contato (1 min)</p>
+              </button>
+            </div>
+
+            <div class="mt-6 rounded-2xl bg-gradient-to-r from-blue-500/15 to-indigo-500/15 border border-white/10 p-4">
+              <p class="text-sm font-semibold">Atendimento direto com a Thayra</p>
+              <p class="text-xs text-white/70 mt-1">Sem robô no meio: clique e me chame agora.</p>
+              <a id="ctaCardWA" href="#" target="_blank" rel="noopener"
+                 class="mt-3 inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-emerald-500/90 hover:bg-emerald-500 px-5 py-3 font-semibold border border-white/10">
+                Chamar no WhatsApp
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M7 17l10-10M9 7h8v8"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <p class="mt-3 text-xs text-white/60">
+            Observação: esta página é focada em conversão e atendimento. Para informações oficiais institucionais, consulte também o portal UniFECAF.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre a Thayra -->
+  <section id="sobre" class="relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="rounded-[2rem] bg-white/5 border border-white/10 p-8 shadow-soft">
+        <div class="grid lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-5">
+            <div class="relative">
+               <!-- FOTO PROFISSIONAL -->
+  <div class="flex justify-center mb-5">
+    <img
+      src="thayyra.jpg"
+      alt="Thayra Santana - UniFECAF"
+   
+  </div>
+              <div class="absolute -bottom-3 left-1/2 -translate-x-1/2 px-4 py-2 rounded-full bg-black/35 border border-white/10 backdrop-blur text-xs text-white/80">
+                28 anos • Casada • Mãe • +5 anos em Educação
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <div class="inline-flex items-center gap-2 rounded-full bg-white/5 border border-white/10 px-3 py-1 text-xs text-white/80">
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              Quem vai te atender
+            </div>
+
+            <h2 class="mt-4 text-3xl sm:text-4xl font-black tracking-tight">
+              Eu não vendo só matrícula. Eu destravo futuros.
+            </h2>
+
+            <p class="mt-4 text-white/75 text-lg leading-relaxed">
+              Meu nome é <span class="font-semibold text-white">Thayra Santana</span>, tenho <span class="font-semibold text-white">28 anos</span>, sou casada e mãe.
+              Sempre trabalhei com vendas, mas há mais de <span class="font-semibold text-white">5 anos</span> escolhi um caminho que faz sentido:
+              <span class="font-semibold text-white">educação</span>.
+            </p>
+
+            <p class="mt-4 text-white/75 text-lg leading-relaxed">
+              Eu sou <span class="font-semibold text-white">especialista de carreira</span>. Traduzindo: eu te ajudo a escolher um curso que combine com você,
+              a organizar o caminho até o início das aulas e a tomar uma decisão com clareza.
+              Cada matrícula que eu realizo é uma história que muda. E eu amo isso.
+            </p>
+
+            <p class="mt-4 text-white/75 text-lg leading-relaxed">
+              Hoje sou <span class="font-semibold text-white">Coordenadora de Vendas Externa</span> da <span class="font-semibold text-white">UniFECAF</span> no polo de <span class="font-semibold text-white">Sinop</span>.
+              Se você quer estudar, mas está com dúvida, medo ou indecisão, vem comigo: a gente resolve.
+            </p>
+
+            <div class="mt-6 flex flex-col sm:flex-row gap-3">
+              <a id="ctaSobreWA" href="#" target="_blank" rel="noopener"
+                 class="inline-flex items-center justify-center gap-2 rounded-2xl bg-emerald-500/95 hover:bg-emerald-500 px-6 py-4 font-semibold shadow-glow border border-white/10">
+                Falar com a Thayra no WhatsApp
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M7 17l10-10M9 7h8v8"/></svg>
+              </a>
+              <a href="#como-funciona"
+                 class="inline-flex items-center justify-center gap-2 rounded-2xl bg-white/5 hover:bg-white/10 px-6 py-4 font-semibold border border-white/10">
+                Fazer o mini teste vocacional
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 14.5l-6-6 1.4-1.4L12 11.7l4.6-4.6L18 8.5z"/></svg>
+              </a>
+            </div>
+
+            <div class="mt-6 grid sm:grid-cols-3 gap-3">
+              <div class="rounded-2xl bg-white/5 border border-white/10 p-4">
+                <p class="text-xs text-white/70">Meu foco</p>
+                <p class="mt-1 font-semibold">Carreira + encaixe na rotina</p>
+              </div>
+              <div class="rounded-2xl bg-white/5 border border-white/10 p-4">
+                <p class="text-xs text-white/70">Meu método</p>
+                <p class="mt-1 font-semibold">Clareza, direção e ação</p>
+              </div>
+              <div class="rounded-2xl bg-white/5 border border-white/10 p-4">
+                <p class="text-xs text-white/70">Meu compromisso</p>
+                <p class="mt-1 font-semibold">Acompanhar até começar</p>
+              </div>
+            </div>
+
+            <p class="mt-4 text-xs text-white/60">
+              *Para a foto aparecer, coloque a imagem na mesma pasta do HTML e renomeie para: <b>thayra-profissional.jpg</b> (ou altere o src).
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses -->
+  <section id="cursos" class="relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
+        <div>
+          <h2 class="text-3xl sm:text-4xl font-black tracking-tight">Cursos de Graduação (EAD e Semipresencial)</h2>
+          <p class="mt-3 text-white/75 max-w-2xl">
+            Escolha sua modalidade e encontre o curso certo. Use a busca para filtrar rapidinho.
+          </p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-3 w-full lg:w-auto">
+          <div class="flex rounded-2xl bg-white/5 border border-white/10 overflow-hidden w-full sm:w-[380px]">
+            <input id="courseSearch" class="w-full bg-transparent px-4 py-3 text-sm outline-none placeholder:text-white/40"
+                   placeholder="Buscar curso (ex.: Fisioterapia, ADS, Pedagogia...)"/>
+            <button id="clearSearch" class="px-4 text-white/70 hover:text-white" title="Limpar">✕</button>
+          </div>
+
+          <div class="inline-flex rounded-2xl bg-white/5 border border-white/10 p-1">
+            <button data-tab="ead" class="tabBtn px-4 py-2 rounded-xl text-sm font-semibold bg-white/10">EAD</button>
+            <button data-tab="semi" class="tabBtn px-4 py-2 rounded-xl text-sm font-semibold text-white/80 hover:text-white">Semipresencial</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-8">
+        <div id="tab-ead" class="tabPanel">
+          <div class="rounded-3xl bg-white/5 border border-white/10 p-6">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+              <div>
+                <p class="text-sm text-white/70">Modalidade EAD</p>
+                <p class="text-xl font-extrabold">Estude no seu ritmo, de onde estiver.</p>
+                <p class="text-sm text-white/70 mt-1">Cursos EAD disponíveis para você iniciar com flexibilidade.</p>
+              </div>
+              <a class="text-sm font-semibold underline underline-offset-4 hover:text-emerald-200"
+                 href="https://www.unifecaf.com.br/graduacao-ead" target="_blank" rel="noopener">
+                Ver lista oficial no site
+              </a>
+            </div>
+            <div id="eadGrid" class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+          </div>
+        </div>
+
+        <div id="tab-semi" class="tabPanel hidden">
+          <div class="rounded-3xl bg-white/5 border border-white/10 p-6">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+              <div>
+                <p class="text-sm text-white/70">Modalidade Semipresencial</p>
+                <p class="text-xl font-extrabold">Online + encontros presenciais (poucos e estratégicos).</p>
+                <p class="text-sm text-white/70 mt-1">Aqui ficam apenas os cursos semipresenciais selecionados.</p>
+              </div>
+              <a class="text-sm font-semibold underline underline-offset-4 hover:text-emerald-200"
+                 href="https://www.unifecaf.com.br/graduacao-semipresencial" target="_blank" rel="noopener">
+                Ver lista oficial no site
+              </a>
+            </div>
+            <div id="semiGrid" class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-8 rounded-3xl bg-gradient-to-r from-emerald-500/15 to-blue-500/15 border border-white/10 p-6 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+        <div>
+          <p class="text-lg font-extrabold">Quer que eu te indique o melhor curso para o seu objetivo?</p>
+          <p class="text-sm text-white/70 mt-1">Me chama no WhatsApp com: “Quero indicação de curso + modalidade”.</p>
+        </div>
+        <a id="ctaStripWA" href="#" target="_blank" rel="noopener"
+           class="inline-flex items-center justify-center gap-2 rounded-2xl bg-emerald-500/90 hover:bg-emerald-500 px-6 py-4 font-semibold border border-white/10">
+          Falar com a Thayra
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M7 17l10-10M9 7h8v8"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Teste Vocacional -->
+  <section id="como-funciona" class="relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-5">
+          <h2 class="text-3xl sm:text-4xl font-black tracking-tight">Mini Teste Vocacional</h2>
+          <p class="mt-3 text-white/75">
+            Responda e eu te digo qual caminho faz mais sentido para você. Sem enrolação, com direção. 🎯
+          </p>
+
+          <div class="mt-6 space-y-3">
+            <div class="rounded-3xl bg-white/5 border border-white/10 p-5">
+              <p class="text-sm text-white/70">Como vou usar seu resultado?</p>
+              <p class="text-lg font-extrabold mt-1">Para te indicar curso + modalidade</p>
+              <ul class="mt-3 space-y-2 text-sm text-white/75 list-disc list-inside">
+                <li>Você entende o motivo da indicação</li>
+                <li>Eu te mostro opções EAD e Semipresencial</li>
+                <li>Se quiser, seguimos para matrícula com acompanhamento</li>
+              </ul>
+            </div>
+
+            <div class="rounded-3xl bg-white/5 border border-white/10 p-5">
+              <p class="text-sm text-white/70">Dica</p>
+              <p class="text-lg font-extrabold mt-1">Responda pelo seu “natural”</p>
+              <p class="text-sm text-white/70 mt-2">Aquilo que você faria mesmo sem ninguém mandar. É aí que mora a vocação.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <div class="rounded-3xl bg-white/5 border border-white/10 p-6 shadow-soft">
+            <div class="flex items-center justify-between gap-4">
+              <div>
+                <p class="text-sm text-white/70">Teste em 30 segundos</p>
+                <p class="text-2xl font-black mt-1">Qual área combina com você?</p>
+              </div>
+              <span class="text-xs font-semibold bg-white/10 border border-white/10 px-3 py-1 rounded-full">vocacional</span>
+            </div>
+
+            <div class="mt-6 grid sm:grid-cols-2 gap-4">
+              <div class="rounded-2xl bg-white/5 border border-white/10 p-5">
+                <p class="font-semibold">Você se realiza ajudando pessoas diretamente?</p>
+                <div class="mt-3 flex gap-2">
+                  <button class="quizBtn flex-1 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 px-4 py-2 text-sm" data-q="pessoas" data-a="sim">Sim</button>
+                  <button class="quizBtn flex-1 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 px-4 py-2 text-sm" data-q="pessoas" data-a="nao">Não</button>
+                </div>
+              </div>
+
+              <div class="rounded-2xl bg-white/5 border border-white/10 p-5">
+                <p class="font-semibold">Você gosta da ideia de ensinar e acompanhar desenvolvimento?</p>
+                <div class="mt-3 flex gap-2">
+                  <button class="quizBtn flex-1 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 px-4 py-2 text-sm" data-q="ensinar" data-a="sim">Sim</button>
+                  <button class="quizBtn flex-1 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 px-4 py-2 text-sm" data-q="ensinar" data-a="nao">Não</button>
+                </div>
+              </div>
+
+              <div class="rounded-2xl bg-white/5 border border-white/10 p-5">
+                <p class="font-semibold">Você curte tecnologia, dados, sistemas, “resolver com lógica”?</p>
+                <div class="mt-3 flex gap-2">
+                  <button class="quizBtn flex-1 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 px-4 py-2 text-sm" data-q="tech" data-a="sim">Sim</button>
+                  <button class="quizBtn flex-1 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 px-4 py-2 text-sm" data-q="tech" data-a="nao">Não</button>
+                </div>
+              </div>
+
+              <div class="rounded-2xl bg-white/5 border border-white/10 p-5">
+                <p class="font-semibold">Você se vê em negócio, estratégia, comunicação ou gestão?</p>
+                <div class="mt-3 flex gap-2">
+                  <button class="quizBtn flex-1 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 px-4 py-2 text-sm" data-q="negocios" data-a="sim">Sim</button>
+                  <button class="quizBtn flex-1 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 px-4 py-2 text-sm" data-q="negocios" data-a="nao">Não</button>
+                </div>
+              </div>
+
+              <div class="rounded-2xl bg-white/5 border border-white/10 p-5 sm:col-span-2">
+                <p class="font-semibold">Você prefere uma rotina com prática presencial em alguns momentos?</p>
+                <div class="mt-3 flex gap-2">
+                  <button class="quizBtn flex-1 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 px-4 py-2 text-sm" data-q="presencial" data-a="sim">Sim</button>
+                  <button class="quizBtn flex-1 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 px-4 py-2 text-sm" data-q="presencial" data-a="nao">Não</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 rounded-3xl bg-black/25 border border-white/10 p-5">
+              <p class="text-sm text-white/70">Resultado</p>
+              <p id="quizResult" class="mt-1 text-xl font-extrabold">Responda as perguntas acima 👆</p>
+              <p id="quizHint" class="mt-2 text-sm text-white/70"></p>
+
+              <div class="mt-4 flex flex-col sm:flex-row gap-3">
+                <a id="ctaQuizWA" href="#" target="_blank" rel="noopener"
+                   class="inline-flex items-center justify-center gap-2 rounded-2xl bg-emerald-500/90 hover:bg-emerald-500 px-6 py-3 font-semibold border border-white/10">
+                  Enviar meu resultado no WhatsApp
+                </a>
+                <button id="resetQuiz" class="inline-flex items-center justify-center gap-2 rounded-2xl bg-white/5 hover:bg-white/10 px-6 py-3 font-semibold border border-white/10">
+                  Resetar
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 grid sm:grid-cols-3 gap-4">
+            <div class="rounded-2xl bg-white/5 border border-white/10 p-5">
+              <p class="text-sm text-white/70">Atendimento</p>
+              <p class="text-lg font-extrabold mt-1">Humano e direto</p>
+              <p class="text-sm text-white/70 mt-2">Sem te deixar no vácuo.</p>
+            </div>
+            <div class="rounded-2xl bg-white/5 border border-white/10 p-5">
+              <p class="text-sm text-white/70">Indicação</p>
+              <p class="text-lg font-extrabold mt-1">Curso certo</p>
+              <p class="text-sm text-white/70 mt-2">Pelo seu perfil e rotina.</p>
+            </div>
+            <div class="rounded-2xl bg-white/5 border border-white/10 p-5">
+              <p class="text-sm text-white/70">Acompanhamento</p>
+              <p class="text-lg font-extrabold mt-1">Até começar</p>
+              <p class="text-sm text-white/70 mt-2">Do “oi” ao “primeira aula”.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="duvidas" class="relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid lg:grid-cols-12 gap-8">
+        <div class="lg:col-span-5">
+          <h2 class="text-3xl sm:text-4xl font-black tracking-tight">Dúvidas frequentes</h2>
+          <p class="mt-3 text-white/75">
+            Se você está com aquela sensação de “quero, mas tenho receio”, beleza: aqui a gente transforma dúvida em plano.
+          </p>
+
+          <div class="mt-6 rounded-3xl bg-gradient-to-r from-blue-500/15 to-indigo-500/15 border border-white/10 p-6">
+            <p class="text-lg font-extrabold">Quer resposta em tempo real?</p>
+            <p class="text-sm text-white/70 mt-1">Me chama no WhatsApp e eu respondo direto.</p>
+            <a id="ctaFaqWA" href="#" target="_blank" rel="noopener"
+               class="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-emerald-500/90 hover:bg-emerald-500 px-6 py-4 font-semibold border border-white/10">
+              Tirar dúvidas agora
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <div class="rounded-3xl bg-white/5 border border-white/10 p-6">
+            <div class="space-y-3" id="faq"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contato" class="relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="rounded-[2rem] bg-white/5 border border-white/10 p-8 shadow-soft">
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-7">
+            <h2 class="text-3xl sm:text-4xl font-black tracking-tight">Fale comigo (sem formulário chato)</h2>
+            <p class="mt-3 text-white/75">
+              Clique no botão e mande uma mensagem. Se preferir, use o texto pronto abaixo, já “cirúrgico” para eu te atender rápido.
+            </p>
+
+            <div class="mt-6 rounded-3xl bg-black/25 border border-white/10 p-5">
+              <p class="text-sm text-white/70">Mensagem pronta</p>
+              <div class="mt-3 flex flex-col gap-3">
+                <div class="rounded-2xl bg-white/5 border border-white/10 p-4">
+                  <p class="text-sm text-white/90" id="msgTemplate">
+                    Oi Thayra! Vim pela sua landing page e quero entender qual curso combina com meu perfil e qual modalidade é melhor pra mim. Pode me ajudar?
+                  </p>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-3">
+                  <button id="copyMsg" class="inline-flex items-center justify-center gap-2 rounded-2xl bg-white/5 hover:bg-white/10 px-6 py-3 font-semibold border border-white/10">
+                    Copiar mensagem
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M8 7a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2V7z"/><path d="M4 17a2 2 0 0 0 2 2h1V7a4 4 0 0 1 4-4h7V2H6a2 2 0 0 0-2 2v13z"/></svg>
+                  </button>
+                  <a id="ctaContactWA" href="#" target="_blank" rel="noopener"
+                     class="inline-flex items-center justify-center gap-2 rounded-2xl bg-emerald-500/90 hover:bg-emerald-500 px-6 py-3 font-semibold border border-white/10">
+                    Enviar no WhatsApp
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M7 17l10-10M9 7h8v8"/></svg>
+                  </a>
+                </div>
+              </div>
+              <p id="copyToast" class="mt-3 text-sm text-emerald-200 hidden">Copiado ✅</p>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="rounded-3xl bg-white/5 border border-white/10 p-6">
+              <p class="text-sm text-white/70">Contato</p>
+              <p class="mt-1 text-2xl font-black">Thayra Santana</p>
+              <p class="text-white/75 mt-2">Coordenadora Comercial Externa • UniFECAF • Sinop (MT)</p>
+
+              <div class="mt-5 space-y-3 text-sm">
+                <div class="flex items-center justify-between gap-3 rounded-2xl bg-black/25 border border-white/10 px-4 py-3">
+                  <span class="text-white/70">WhatsApp</span>
+                  <span class="font-semibold">(66) 9 9680-4579</span>
+                </div>
+                <div class="flex items-center justify-between gap-3 rounded-2xl bg-black/25 border border-white/10 px-4 py-3">
+                  <span class="text-white/70">Atendo</span>
+                  <span class="font-semibold">Sinop e região</span>
+                </div>
+                <div class="rounded-2xl bg-black/25 border border-white/10 px-4 py-3">
+                  <p class="text-white/70">Modalidades</p>
+                  <p class="mt-1 font-semibold">EAD e Semipresencial</p>
+                </div>
+              </div>
+
+              <div class="mt-6 grid gap-3">
+                <a id="ctaSideWA" href="#" target="_blank" rel="noopener"
+                   class="inline-flex items-center justify-center gap-2 rounded-2xl bg-emerald-500/90 hover:bg-emerald-500 px-6 py-4 font-semibold border border-white/10">
+                  Chamar no WhatsApp
+                </a>
+                <a href="#cursos"
+                   class="inline-flex items-center justify-center gap-2 rounded-2xl bg-white/5 hover:bg-white/10 px-6 py-4 font-semibold border border-white/10">
+                  Ver cursos novamente
+                </a>
+              </div>
+
+              <p class="mt-5 text-xs text-white/60">
+                *Esta landing page é uma apresentação comercial e de atendimento. Conteúdos institucionais podem ser consultados no portal UniFECAF.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="mt-10 text-center text-xs text-white/50">
+        <p>© <span id="year"></span> • Thayra Santana • UniFECAF • Sinop (MT)</p>
+      </footer>
+    </div>
+  </section>
+
+  <!-- Modal: Lead capture -->
+  <div id="leadModal" class="fixed inset-0 z-[60] hidden">
+    <div class="absolute inset-0 bg-black/60 backdrop-blur"></div>
+    <div class="absolute inset-0 grid place-items-center p-4">
+      <div class="w-full max-w-lg rounded-3xl bg-[#0B1020] border border-white/10 shadow-glow">
+        <div class="p-6">
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <p class="text-sm text-white/70">Prioridade no atendimento</p>
+              <p class="text-2xl font-black mt-1">Me diga só o essencial 🙂</p>
+              <p class="text-sm text-white/70 mt-2">Isso não envia nada sozinho. Apenas monta uma mensagem pronta para você mandar no WhatsApp.</p>
+            </div>
+            <button id="closeLead" class="w-10 h-10 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 grid place-items-center">✕</button>
+          </div>
+
+          <div class="mt-5 grid gap-3">
+            <input id="leadName" class="rounded-2xl bg-white/5 border border-white/10 px-4 py-3 text-sm outline-none placeholder:text-white/40" placeholder="Seu nome"/>
+            <input id="leadCity" class="rounded-2xl bg-white/5 border border-white/10 px-4 py-3 text-sm outline-none placeholder:text-white/40" placeholder="Cidade (ex.: Sinop)"/>
+            <select id="leadInterest" class="rounded-2xl bg-white/5 border border-white/10 px-4 py-3 text-sm outline-none">
+              <option value="" selected>Qual seu interesse?</option>
+              <option>Quero escolher um curso</option>
+              <option>Já sei o curso, quero saber valores/bolsa</option>
+              <option>Transferência</option>
+              <option>Segunda graduação</option>
+              <option>Vestibular / ENEM</option>
+            </select>
+
+            <div class="grid sm:grid-cols-2 gap-3">
+              <select id="leadMode" class="rounded-2xl bg-white/5 border border-white/10 px-4 py-3 text-sm outline-none">
+                <option value="" selected>Modalidade</option>
+                <option>EAD</option>
+                <option>Semipresencial</option>
+                <option>Quero entender as duas</option>
+              </select>
+              <input id="leadCourse" class="rounded-2xl bg-white/5 border border-white/10 px-4 py-3 text-sm outline-none placeholder:text-white/40" placeholder="Curso (se já tiver em mente)"/>
+            </div>
+
+            <textarea id="leadNote" rows="3" class="rounded-2xl bg-white/5 border border-white/10 px-4 py-3 text-sm outline-none placeholder:text-white/40" placeholder="Mensagem extra (opcional)"></textarea>
+
+            <div class="mt-2 flex flex-col sm:flex-row gap-3">
+              <button id="saveLead" class="inline-flex items-center justify-center gap-2 rounded-2xl bg-white/5 hover:bg-white/10 px-6 py-3 font-semibold border border-white/10">
+                Salvar (no navegador)
+              </button>
+              <a id="sendLeadWA" href="#" target="_blank" rel="noopener"
+                 class="inline-flex items-center justify-center gap-2 rounded-2xl bg-emerald-500/90 hover:bg-emerald-500 px-6 py-3 font-semibold border border-white/10">
+                Montar mensagem e enviar no WhatsApp
+              </a>
+            </div>
+
+            <p class="text-xs text-white/55">Ao clicar em salvar, os dados ficam apenas no seu navegador (localStorage).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================
+    // Config
+    // =========================
+    const PHONE_E164 = "556696804579";
+    const DEFAULT_MSG = "Oi Thayra! Vim pela sua landing page e quero entender qual curso combina com meu perfil e qual modalidade é melhor pra mim. Pode me ajudar?";
+
+    // EAD (mantidos)
+    const coursesEAD = [
+      { name: "Administração (EAD)", duration: "4 anos", area: "Gestão e Negócios" },
+      { name: "Análise e Desenvolvimento de Sistemas (EAD)", duration: "2,5 anos", area: "Tecnologia" },
+      { name: "Ciência de Dados (EAD)", duration: "2,5 anos", area: "Tecnologia" },
+      { name: "Ciências Contábeis (EAD)", duration: "4 anos", area: "Gestão e Negócios" },
+      { name: "Computação em Nuvem (EAD)", duration: "2,5 anos", area: "Tecnologia" },
+      { name: "Creator & Digital Influencer (EAD)", duration: "18 meses", area: "Comunicação" },
+      { name: "Defesa Cibernética (EAD)", duration: "2,5 anos", area: "Tecnologia" },
+      { name: "Design de Interiores (EAD)", duration: "2 anos", area: "Arquitetura" },
+      { name: "Design Gráfico (EAD)", duration: "2 anos", area: "Comunicação" },
+      { name: "Gestão Comercial (EAD)", duration: "2 anos", area: "Gestão e Negócios" },
+      { name: "Gestão da Tecnologia da Informação (EAD)", duration: "2,5 anos", area: "Tecnologia" },
+      { name: "Gestão de Recursos Humanos (EAD)", duration: "2 anos", area: "Gestão e Negócios" },
+      { name: "Gestão de Segurança Privada (EAD)", duration: "2 anos", area: "Gestão e Negócios" },
+      { name: "Gestão de Segurança Pública (EAD)", duration: "2 anos", area: "Gestão e Negócios" },
+      { name: "Gestão Financeira (EAD)", duration: "2 anos", area: "Gestão e Negócios" },
+      { name: "Gestão Pública (EAD)", duration: "2 anos", area: "Gestão e Negócios" },
+      { name: "Inteligência Artificial e Automação Digital (EAD)", duration: "18 meses", area: "Tecnologia" },
+      { name: "Logística (EAD)", duration: "2 anos", area: "Gestão e Negócios" },
+      { name: "Marketing (EAD)", duration: "2 anos", area: "Gestão e Negócios" },
+      { name: "Marketing Digital (EAD)", duration: "2 anos", area: "Comunicação" },
+      { name: "Processos Gerenciais (EAD)", duration: "2 anos", area: "Gestão e Negócios" }
+    ];
+
+    // Semipresencial (apenas os 3 que você pediu)
+    const coursesSemi = [
+      { name: "Fisioterapia (Semipresencial)", duration: "5 anos", area: "Saúde" },
+      { name: "Pedagogia (Semipresencial)", duration: "4 anos", area: "Educação" },
+      { name: "Educação Física - Bacharelado (Semipresencial)", duration: "4 anos", area: "Saúde" }
+    ];
+
+    const faqItems = [
+      { q: "O diploma EAD/Semipresencial tem a mesma validade?", a: "Sim. A validade do diploma é a mesma. O que muda é o formato de estudo (rotina e dinâmica)." },
+      { q: "Qual modalidade é melhor para quem trabalha e tem pouco tempo?", a: "Geralmente o EAD é o mais indicado por dar autonomia de horários. Mas eu te ajudo a avaliar caso a caso." },
+      { q: "Semipresencial: eu preciso ir sempre ao polo?", a: "No semipresencial, a rotina combina atividades online e encontros presenciais em datas específicas. Eu te explico certinho conforme o curso." },
+      { q: "Como faço para ingressar?", a: "Você pode usar ENEM, vestibular online, transferência ou segunda graduação. Me chama no WhatsApp e eu te digo o melhor caminho." },
+      { q: "Vocês têm atendimento por WhatsApp?", a: "Sim, e aqui é direto comigo 🙂. Clique no botão e eu te respondo." }
+    ];
+
+    // =========================
+    // Helpers
+    // =========================
+    const $ = (sel) => document.querySelector(sel);
+    const $$ = (sel) => Array.from(document.querySelectorAll(sel));
+
+    function encodeWA(text) {
+      return `https://wa.me/${PHONE_E164}?text=${encodeURIComponent(text)}`;
+    }
+
+    function getUTM() {
+      const p = new URLSearchParams(location.search);
+      const keys = ["utm_source","utm_medium","utm_campaign","utm_content","utm_term"];
+      const utm = {};
+      keys.forEach(k => { if (p.get(k)) utm[k] = p.get(k); });
+      return utm;
+    }
+
+    function buildMsg(base) {
+      const utm = getUTM();
+      const utmStr = Object.keys(utm).length
+        ? `\n\n(UTM: ${Object.entries(utm).map(([k,v]) => `${k}=${v}`).join(" | ")})`
+        : "";
+      return base + utmStr;
+    }
+
+    function badge(area) {
+      const map = {
+        "Tecnologia": "bg-blue-500/15 text-blue-200 border-blue-400/20",
+        "Saúde": "bg-emerald-500/15 text-emerald-200 border-emerald-400/20",
+        "Educação": "bg-indigo-500/15 text-indigo-200 border-indigo-400/20",
+        "Gestão e Negócios": "bg-amber-500/15 text-amber-200 border-amber-400/20",
+        "Comunicação": "bg-fuchsia-500/15 text-fuchsia-200 border-fuchsia-400/20",
+        "Arquitetura": "bg-teal-500/15 text-teal-200 border-teal-400/20"
+      };
+      return map[area] || "bg-white/10 text-white/80 border-white/10";
+    }
+
+    function courseCard(c, modeLabel) {
+      return `
+        <div class="courseCard rounded-3xl bg-white/5 border border-white/10 p-5 hover:bg-white/10 transition shadow-soft"
+             data-name="${(c.name || "").toLowerCase()}"
+             data-area="${(c.area || "").toLowerCase()}">
+          <div class="flex items-start justify-between gap-3">
+            <div>
+              <p class="text-xs text-white/60">${modeLabel}</p>
+              <p class="mt-1 text-lg font-extrabold leading-snug">${c.name}</p>
+            </div>
+            <span class="text-[11px] font-semibold px-3 py-1 rounded-full border ${badge(c.area)}">${c.area}</span>
+          </div>
+          <div class="mt-4 flex items-center justify-between text-sm text-white/70">
+            <span>Duração</span>
+            <span class="font-semibold text-white/85">${c.duration}</span>
+          </div>
+          <div class="mt-4 flex flex-col gap-2">
+            <a class="courseWA inline-flex items-center justify-center gap-2 rounded-2xl bg-emerald-500/85 hover:bg-emerald-500 px-4 py-3 font-semibold border border-white/10"
+               target="_blank" rel="noopener" href="#">
+              Quero esse curso
+            </a>
+            <button class="courseInfo inline-flex items-center justify-center gap-2 rounded-2xl bg-white/5 hover:bg-white/10 px-4 py-3 font-semibold border border-white/10">
+              Tirar dúvida
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================
+    // Render
+    // =========================
+    function renderCourses() {
+      $("#eadGrid").innerHTML = coursesEAD.map(c => courseCard(c, "EAD")).join("");
+      $("#semiGrid").innerHTML = coursesSemi.map(c => courseCard(c, "Semipresencial")).join("");
+
+      $$(".courseCard").forEach(card => {
+        const title = card.querySelector(".text-lg")?.textContent?.trim() || "um curso";
+        const btn = card.querySelector(".courseWA");
+        const btnInfo = card.querySelector(".courseInfo");
+
+        btn.href = encodeWA(buildMsg(`Oi Thayra! Tenho interesse em ${title}. Pode me explicar como funciona e quais condições/bolsas estão disponíveis?`));
+        btnInfo.addEventListener("click", () => {
+          window.open(encodeWA(buildMsg(`Oi Thayra! Estou com dúvidas sobre ${title}. Pode me orientar?`)), "_blank");
+        });
+      });
+    }
+
+    function renderFAQ() {
+      $("#faq").innerHTML = faqItems.map((it, idx) => `
+        <div class="rounded-2xl bg-white/5 border border-white/10 overflow-hidden">
+          <button class="faqBtn w-full text-left px-5 py-4 flex items-center justify-between gap-4" aria-expanded="false" data-i="${idx}">
+            <span class="font-semibold">${it.q}</span>
+            <span class="w-9 h-9 grid place-items-center rounded-xl bg-white/5 border border-white/10">+</span>
+          </button>
+          <div class="faqPanel hidden px-5 pb-5 text-sm text-white/75">${it.a}</div>
+        </div>
+      `).join("");
+
+      $$(".faqBtn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const panel = btn.parentElement.querySelector(".faqPanel");
+          const expanded = btn.getAttribute("aria-expanded") === "true";
+          btn.setAttribute("aria-expanded", String(!expanded));
+          panel.classList.toggle("hidden");
+          btn.querySelector("span:last-child").textContent = expanded ? "+" : "–";
+        });
+      });
+    }
+
+    // =========================
+    // Tabs + Search
+    // =========================
+    function setTab(tab) {
+      $$(".tabBtn").forEach(b => {
+        const isActive = b.dataset.tab === tab;
+        b.classList.toggle("bg-white/10", isActive);
+        b.classList.toggle("text-white", isActive);
+        b.classList.toggle("text-white/80", !isActive);
+      });
+      $("#tab-ead").classList.toggle("hidden", tab !== "ead");
+      $("#tab-semi").classList.toggle("hidden", tab !== "semi");
+      filterCourses();
+    }
+
+    function filterCourses() {
+      const q = ($("#courseSearch").value || "").trim().toLowerCase();
+      const activeTab = $$(".tabBtn").find(b => b.classList.contains("bg-white/10"))?.dataset?.tab || "ead";
+      const grid = activeTab === "ead" ? $("#eadGrid") : $("#semiGrid");
+      const cards = Array.from(grid.querySelectorAll(".courseCard"));
+
+      cards.forEach(card => {
+        const name = card.dataset.name || "";
+        const area = card.dataset.area || "";
+        const show = !q || name.includes(q) || area.includes(q);
+        card.classList.toggle("hidden", !show);
+      });
+    }
+
+    // =========================
+    // Vocational Quiz
+    // =========================
+    const quizState = { pessoas: null, ensinar: null, tech: null, negocios: null, presencial: null };
+
+    function pickTopArea() {
+      const scores = { saude: 0, educacao: 0, tech: 0, negocios: 0 };
+
+      if (quizState.pessoas === "sim") scores.saude += 2;
+      if (quizState.ensinar === "sim") scores.educacao += 3;
+      if (quizState.tech === "sim") scores.tech += 3;
+      if (quizState.negocios === "sim") scores.negocios += 2;
+
+      // se tudo "não", puxa para negócios/gestão (geralmente mais amplo)
+      const anyYes = Object.values(quizState).some(v => v === "sim");
+      if (!anyYes) scores.negocios += 2;
+
+      // desempate simples
+      const entries = Object.entries(scores).sort((a,b) => b[1]-a[1]);
+      return entries[0][0];
+    }
+
+    function computeQuiz() {
+      const answered = Object.values(quizState).filter(Boolean).length;
+
+      if (answered === 0) {
+        $("#quizResult").textContent = "Responda as perguntas acima 👆";
+        $("#quizHint").textContent = "";
+        $("#ctaQuizWA").href = encodeWA(buildMsg(DEFAULT_MSG));
+        return;
+      }
+
+      const area = pickTopArea();
+      const wantsPresencial = quizState.presencial === "sim";
+
+      let recommendation = "";
+      let options = [];
+
+      if (area === "saude") {
+        if (wantsPresencial) {
+          recommendation = "Área da Saúde (com prática): Semipresencial";
+          options = ["Fisioterapia (Semipresencial)", "Educação Física - Bacharelado (Semipresencial)"];
+        } else {
+          recommendation = "Área da Saúde: podemos avaliar Semipresencial (recomendado) e sua rotina";
+          options = ["Fisioterapia (Semipresencial)", "Educação Física - Bacharelado (Semipresencial)"];
+        }
+      } else if (area === "educacao") {
+        recommendation = "Área da Educação: Semipresencial";
+        options = ["Pedagogia (Semipresencial)"];
+      } else if (area === "tech") {
+        recommendation = "Área de Tecnologia: EAD";
+        options = ["Análise e Desenvolvimento de Sistemas (EAD)", "Ciência de Dados (EAD)", "Computação em Nuvem (EAD)", "Defesa Cibernética (EAD)"];
+      } else {
+        recommendation = "Área de Gestão/Negócios: EAD";
+        options = ["Administração (EAD)", "Gestão de Recursos Humanos (EAD)", "Marketing (EAD)", "Processos Gerenciais (EAD)", "Gestão Financeira (EAD)"];
+      }
+
+      const optionsTxt = options.slice(0,4).join(" • ");
+      $("#quizResult").textContent = `Seu caminho tende a ser: ${recommendation}`;
+      $("#quizHint").textContent = `Sugestões para você: ${optionsTxt}. Quer que eu refine pelo seu objetivo e rotina?`;
+
+      const msg = buildMsg(
+        `Oi Thayra! Fiz o mini teste vocacional da sua landing page.\n` +
+        `Resultado: ${recommendation}\n` +
+        `Sugestões: ${optionsTxt}\n\n` +
+        `Pode me ajudar a escolher a melhor opção e me orientar no passo a passo da matrícula?`
+      );
+      $("#ctaQuizWA").href = encodeWA(msg);
+    }
+
+    // =========================
+    // Lead modal
+    // =========================
+    function openLead() { $("#leadModal").classList.remove("hidden"); }
+    function closeLead() { $("#leadModal").classList.add("hidden"); }
+
+    function loadLead() {
+      try {
+        const raw = localStorage.getItem("lead_unifecaf_thayra");
+        if (!raw) return;
+        const data = JSON.parse(raw);
+        $("#leadName").value = data.name || "";
+        $("#leadCity").value = data.city || "";
+        $("#leadInterest").value = data.interest || "";
+        $("#leadMode").value = data.mode || "";
+        $("#leadCourse").value = data.course || "";
+        $("#leadNote").value = data.note || "";
+      } catch {}
+    }
+
+    function saveLead() {
+      const data = {
+        name: $("#leadName").value.trim(),
+        city: $("#leadCity").value.trim(),
+        interest: $("#leadInterest").value,
+        mode: $("#leadMode").value,
+        course: $("#leadCourse").value.trim(),
+        note: $("#leadNote").value.trim(),
+        savedAt: new Date().toISOString()
+      };
+      localStorage.setItem("lead_unifecaf_thayra", JSON.stringify(data));
+      return data;
+    }
+
+    function buildLeadMessage(data) {
+      const parts = [
+        `Oi Thayra! Vim pela sua landing page 😊`,
+        data.name ? `Meu nome: ${data.name}` : null,
+        data.city ? `Cidade: ${data.city}` : null,
+        data.interest ? `Interesse: ${data.interest}` : null,
+        data.mode ? `Modalidade: ${data.mode}` : null,
+        data.course ? `Curso em mente: ${data.course}` : null,
+        data.note ? `Obs: ${data.note}` : null,
+        `Pode me orientar com o melhor caminho para matrícula?`
+      ].filter(Boolean).join("\n");
+      return buildMsg(parts);
+    }
+
+    // =========================
+    // Init / Bindings
+    // =========================
+    function wireWhatsApps() {
+      const hero = encodeWA(buildMsg(DEFAULT_MSG));
+      $("#waFloat").href = hero;
+      $("#ctaHeroWA").href = hero;
+      $("#ctaCardWA").href = hero;
+      $("#ctaStripWA").href = encodeWA(buildMsg("Oi Thayra! Quero indicação de curso + modalidade. Pode me ajudar?"));
+      $("#ctaFaqWA").href = encodeWA(buildMsg("Oi Thayra! Estou com algumas dúvidas sobre cursos e modalidades. Pode me orientar?"));
+      $("#ctaContactWA").href = encodeWA(buildMsg($("#msgTemplate").textContent.trim()));
+      $("#ctaSideWA").href = hero;
+      $("#ctaSobreWA").href = encodeWA(buildMsg("Oi Thayra! Vim pela sua landing page e quero conversar sobre minha graduação. Pode me orientar?"));
+
+      $("#btnQuick").addEventListener("click", () => window.open(hero, "_blank"));
+    }
+
+    function wireUI() {
+      $("#year").textContent = new Date().getFullYear();
+
+      $("#mobileMenuBtn").addEventListener("click", () => $("#mobileMenu").classList.toggle("hidden"));
+
+      $$(".tabBtn").forEach(btn => btn.addEventListener("click", () => setTab(btn.dataset.tab)));
+
+      $("#courseSearch").addEventListener("input", filterCourses);
+      $("#clearSearch").addEventListener("click", () => { $("#courseSearch").value = ""; filterCourses(); });
+
+      // quiz buttons
+      $$(".quizBtn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const q = btn.dataset.q;
+          const a = btn.dataset.a;
+          quizState[q] = a;
+
+          $$(".quizBtn").filter(b => b.dataset.q === q).forEach(b => {
+            b.classList.remove("bg-emerald-500/30","border-emerald-400/30");
+            b.classList.add("bg-white/5","border-white/10");
+          });
+          btn.classList.remove("bg-white/5","border-white/10");
+          btn.classList.add("bg-emerald-500/30","border-emerald-400/30");
+
+          computeQuiz();
+        });
+      });
+
+      $("#resetQuiz").addEventListener("click", () => {
+        Object.keys(quizState).forEach(k => quizState[k] = null);
+        $$(".quizBtn").forEach(b => {
+          b.classList.remove("bg-emerald-500/30","border-emerald-400/30");
+          b.classList.add("bg-white/5","border-white/10");
+        });
+        computeQuiz();
+      });
+
+      $("#btnLead").addEventListener("click", () => { loadLead(); openLead(); });
+      $("#closeLead").addEventListener("click", closeLead);
+      $("#leadModal").addEventListener("click", (e) => { if (e.target === $("#leadModal").firstElementChild) closeLead(); });
+
+      $("#saveLead").addEventListener("click", () => {
+        saveLead();
+        const toast = document.createElement("div");
+        toast.textContent = "Salvo ✅";
+        toast.className = "fixed z-[70] bottom-24 right-6 rounded-2xl bg-white/10 border border-white/10 backdrop-blur px-4 py-3 text-sm";
+        document.body.appendChild(toast);
+        setTimeout(() => toast.remove(), 1600);
+      });
+
+      $("#sendLeadWA").addEventListener("click", () => {
+        const data = saveLead();
+        $("#sendLeadWA").href = encodeWA(buildLeadMessage(data));
+      });
+
+      // botão do card do hero para descer no teste
+      $("#btnQuiz").addEventListener("click", () => {
+        document.querySelector("#como-funciona").scrollIntoView({ behavior: "smooth" });
+      });
+
+      // copy msg
+      $("#copyMsg").addEventListener("click", async () => {
+        const txt = $("#msgTemplate").textContent.trim();
+        try {
+          await navigator.clipboard.writeText(txt);
+          $("#copyToast").classList.remove("hidden");
+          setTimeout(() => $("#copyToast").classList.add("hidden"), 1400);
+        } catch {
+          alert("Não consegui copiar automaticamente. Selecione e copie manualmente 🙂");
+        }
+      });
+    }
+
+    // =========================
+    // Boot
+    // =========================
+    renderCourses();
+    renderFAQ();
+    wireWhatsApps();
+    wireUI();
+    setTab("ead");
+    computeQuiz();
+  </script>
+</body>
+</html>
